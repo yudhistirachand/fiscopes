@@ -72,8 +72,8 @@ with st.sidebar:
     up = st.file_uploader("Ganti data (Excel .xlsx)", type=["xlsx", "xlsm"],
                           help="Kosongkan untuk memakai data bawaan repositori.")
     st.divider()
-    st.caption("**KELOMPOK 4**  \nNazwa Nurul A P H (2408643)  \nPika (2402549)  \n"
-               "Siti Hafshoh N M (2400640)  \nYudhistira Aulia C (2405265)  \n**FISIKA A | 2024**")
+    st.caption("**KELOMPOK 4**  \nNazwa Nurul Azizah Putri Haryani (2408643)  \nPika (2402549)  \n"
+               "Siti Hafshoh Nurul Millah (2400640)  \nYudhistira Aulia Chandra (2405265)  \n**FISIKA A | 2024**")
 
 try:
     if up is not None:
