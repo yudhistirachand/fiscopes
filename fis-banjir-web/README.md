@@ -1,4 +1,4 @@
-# FIS Mamdani – Kerawanan Banjir Kabupaten Bandung (versi web)
+# FIS Mamdani – Kerawanan Banjir Kabupaten Bandung
 
 Dashboard Streamlit untuk analisis kerawanan banjir dengan Fuzzy Inference System Mamdani.
 
